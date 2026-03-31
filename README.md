@@ -57,6 +57,7 @@ pip install depthai
 Clone the repository:
 
 git clone https://github.com/Yashvee30/person_follow.git
+
 cd person_detect
 
 Run the detection script:
